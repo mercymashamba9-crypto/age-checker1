@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+    </head>
+    <body>
+        <h1>Welcome to the Age Checker Page</h1>
+        <p>Please refresh the page to check your age again.</p>
+        <script>
+    // Ask the user for their year of birth
+    let birthYear = prompt("Please enter your year of birth:");
+    let currentYear = new Date().getFullYear();
+    let age = currentYear - birthYear;
+    
+    if (birthYear === null) {
+        alert("Please enter your year of birth.");
+    }
+    else if (isNaN(birthYear) || birthYear <= 0 || birthYear > currentYear) {
+        alert("Please enter a valid year of birth.");
+ 
+    } 
+    else {
+     
+        alert("You are " + age + " years old.");
+    }
+        </script>
+    </body>
+</html>
